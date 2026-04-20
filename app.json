@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Mucit Adasi",
+    "slug": "mucitadasi",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "mucitadasi",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#FFF8F0"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.mucitadasi.app"
+    },
+    "android": {
+      "package": "com.mucitadasi.app"
+    },
+    "web": {
+      "bundler": "metro"
+    },
+    "plugins": ["expo-font", "expo-localization"]
+  }
+}
